@@ -303,7 +303,6 @@ st.dataframe(summary_table, use_container_width=True, height=300)
 
 st.markdown("---")
 
-
 # === ПОДПИСЬ ===
 st.markdown("---")
 st.caption("Дашборд создал Карандаев Д.Е")
